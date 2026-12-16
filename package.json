@@ -1,0 +1,49 @@
+{
+  "name": "tourneymanager",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "build": "tsc --noEmit && vite build",
+    "dev": "vite"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TughluqDev/TourneyManager.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/TughluqDev/TourneyManager/issues"
+  },
+  "homepage": "https://github.com/TughluqDev/TourneyManager#readme",
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@playwright/test": "^1.66.0",
+    "@radix-ui/react-slot": "^1.5.3",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.92.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwind-merge": "^3.7.3",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.4"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}

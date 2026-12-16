@@ -1,0 +1,139 @@
+﻿.su-grid,
+.su-stack,
+.su-box {
+  display: grid;
+  align-items: start;
+  gap: 18px;
+  min-width: 0;
+}
+.su-grid {
+  grid-template-columns: minmax(320px, 0.85fr) minmax(370px, 1.15fr);
+}
+.panel.su-box {
+  padding: clamp(16px, 1.6vw, 24px);
+  gap: 16px;
+  overflow-wrap: anywhere;
+  grid-template-columns: minmax(0, 1fr);
+}
+.su-box :is(.row, .between) {
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.su-box textarea {
+  width: 100%;
+  resize: vertical;
+  line-height: 1.6;
+}
+.su-box input[hidden] {
+  display: none;
+}
+.su-box form input {
+  min-width: 0;
+  flex: 1;
+}
+.su-box [role='alert'] {
+  color: #ff9d9d;
+}
+.su-box .muted {
+  font-size: 13px;
+  line-height: 1.55;
+}
+.su-controls {
+  min-width: 0;
+  border: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.su-controls label,
+.su-person,
+.su-division,
+.su-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+.su-controls label {
+  justify-content: space-between;
+}
+.su-controls :is(input, select) {
+  width: 47%;
+}
+.su-division {
+  flex-wrap: wrap;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+.su-division span:last-child {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: 13px;
+}
+.su-projection {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: #0b151a;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 13px 0;
+}
+.su-projection span {
+  font-size: 11px;
+  color: var(--muted);
+  padding: 0 12px;
+}
+.su-projection span + span {
+  border-left: 1px solid var(--line);
+}
+.su-projection strong {
+  font:
+    700 29px 'Barlow Condensed',
+    sans-serif;
+  color: var(--teal);
+  display: block;
+  margin-bottom: 4px;
+}
+.su-person {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--line);
+  gap: 4px;
+}
+.su-person strong {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 600;
+}
+.su-person select {
+  width: 36%;
+  font-size: 13px;
+  padding: 6px;
+}
+.su-person button,
+.su-division button {
+  padding: 8px;
+  color: var(--muted);
+}
+.su-person button:last-child:hover {
+  color: #ff7777;
+}
+.su-box .su-header {
+  justify-content: space-between;
+  width: 100%;
+  text-align: left;
+  background: #19292e;
+  padding: 9px 11px;
+  color: var(--teal);
+  border-radius: 4px;
+}
+.su-empty {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  padding: 40px 0;
+}
+@media (max-width: 1020px) {
+  .su-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

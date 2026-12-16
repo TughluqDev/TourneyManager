@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.exe
+*.db*
+test-results/
+playwright-report/
+shots/
+*.log
+.cache/

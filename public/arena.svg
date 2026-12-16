@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 300" fill="none" stroke-linejoin="round" stroke-linecap="round">
+ <defs>
+  <linearGradient id="steel" x2=".2" y2="1">
+   <stop stop-color="#376570"/><stop offset=".45" stop-color="#193740"/><stop offset="1" stop-color="#09191f"/>
+  </linearGradient>
+  <linearGradient id="floor" x2=".6" y2="1">
+   <stop stop-color="#163039"/><stop offset=".55" stop-color="#24434a"/><stop offset="1" stop-color="#12262d"/>
+  </linearGradient>
+  <filter id="glow" x="-65%" y="-125%" width="230%" height="350%">
+   <feGaussianBlur stdDeviation="8"/>
+  </filter>
+  <radialGradient id="gold" cx=".33" cy=".25" r=".75">
+   <stop stop-color="#fffed0"/><stop offset=".48" stop-color="#ffde47"/><stop offset="1" stop-color="#ce8513"/>
+  </radialGradient>
+  <pattern id="grid" width="19" height="20" patternUnits="userSpaceOnUse">
+   <path d="M19 0H0V20" stroke="#b6faf2" opacity=".26" stroke-width=".8"/>
+   <path d="M9 10h2m-1-1v2" stroke="#81ecde" opacity=".32" stroke-width=".6"/>
+  </pattern>
+  <pattern id="bars" width="6" height="12" patternUnits="userSpaceOnUse">
+   <path d="M0 0V12" stroke="#b5ecea" stroke-width="3"/>
+  </pattern>
+  <g id="ball">
+   <ellipse rx="3.5" ry="1.8" cy="1" fill="#06161a" opacity=".62"/>
+   <circle r="2.55" cy="-1" fill="url(#gold)"/>
+  </g>
+  <g id="fuel">
+   <use xlink:href="#ball" x="-8" y="-3"/>
+   <use xlink:href="#ball" x="6" y="-4"/>
+   <use xlink:href="#ball" x="2" y="-2"/>
+   <use xlink:href="#ball" x="-3" y="1"/>
+   <use xlink:href="#ball" x="3" y="2"/>
+   <use xlink:href="#ball" x="14" y="3"/>
+   <use xlink:href="#ball" x="-10" y="6"/>
+  </g>
+  <g id="hub" stroke="#80bbc1" stroke-width=".8">
+   <ellipse rx="55" ry="18" fill="currentColor" stroke="none" filter="url(#glow)" opacity=".58"/>
+   <ellipse rx="50" ry="21" cy="-76" fill="currentColor" stroke="none" filter="url(#glow)" opacity=".42"/>
+   <path d="M-43-4l40-18 46 12v17L4 25l-47-12Z" fill="#07171b" opacity=".46" stroke="none"/>
+   <path d="M-36 0v-44l39 10v44Z" fill="url(#steel)"/>
+   <path d="M3 10v-44l33-17v44Z" fill="#0a1e26"/>
+   <path d="M-31-1v-33l29 7V6Z M7 4v-33l25-13v33Z" fill="#07151b" stroke="#476574"/>
+   <path d="M-29-3v-25l9 14 15-7V3M9 0v-23l10 5 10-17v24" stroke="#496974" stroke-width="2"/>
+   <path d="M-34 0l35 9m4-1 29-15M-36-41l39 10 33-17" stroke="currentColor" stroke-width="3"/>
+   <path d="M-38-43l-7-30 49 13-1 28Z" fill="url(#steel)"/>
+   <path d="M3-32l1-28 41-21-8 30Z" fill="#102228"/>
+   <path d="M-36-47l-4-18 39 10-1 17ZM7-38v-18l33-17-5 19Z" fill="currentColor" stroke="none" opacity=".74"/>
+   <path d="M-35-48l-4-16 37 10M7-54l32-17-4 17" stroke="#eefeff" opacity=".52"/>
+   <path d="M-44-73l41-21 48 13L4-60Z" fill="#09191c" stroke="currentColor" stroke-width="4"/>
+   <path d="M-44-75l41-21 48 13L4-62Z" stroke="#bdfbfa" stroke-width="1.3"/>
+   <path d="M-34-74l32-16 37 10L4-64Z" fill="currentColor" fill-opacity=".36" stroke="#65919d"/>
+   <path d="M-24-72l23-12 25 7-22 11Z" fill="#07181e" stroke="#07181e"/>
+   <path d="M-31-58l2 8 5 1-1-8Zm9 2 1 8 5 1-1-8Zm9 2 1 8 5 1-1-8Z" fill="#fff" opacity=".48" stroke="none"/>
+   <path d="M-32-25l6 2m1 1 6 2m-13 0 6 2m1 1 6 2" stroke="#ffe78e"/>
+   <path d="M-38-42l41 11 34-18M4-31v40" stroke="#c1fff9"/>
+   <path d="M-45-73l49 13 41-21" stroke="currentColor" stroke-width="2"/>
+  </g>
+  <g id="truss" stroke="#88bec0" stroke-width="1.2">
+   <path d="M0 0v-35l45-23v35m-40 20v-24l35-18v24" fill="#0a232b" fill-opacity=".34"/>
+   <path d="M0-34l-12-3 45-23 12 3L0-34v7l45-23v-7M-12-37v34L0 0" fill="url(#steel)"/>
+   <path d="M-10-34L-2-25l-8 3 8 10-8 4 8 7M1-34l9 2 1-7 11 1v-7l11 2 1-8 10 1M4-25v23l-4-5 4-8-4-5" stroke-width=".9"/>
+   <path d="M-12-36L0-33l45-23M0-25l45-23" stroke="currentColor" stroke-width="2"/>
+  </g>
+  <g id="tower" stroke="#9fd5d7">
+   <path d="M-25 2v-61l13 4V6Z" fill="url(#steel)"/>
+   <path d="M-12 6v-61l6-3V3Zm29-15v-61l6-3v61Z" fill="#142a32"/>
+   <path d="M5-12v-61l12 3v61Z" fill="url(#steel)"/>
+   <path d="M-9-46l28-15M-9-30l28-15M-9-14L19-29" stroke-width="3"/>
+   <path d="M-9-45l28-15M-9-29l28-15M-9-13L19-28" stroke="currentColor" stroke-width="2"/>
+   <path d="M-23-54l9 15-9 8 9 14-9 11M7-67l8 15-8 10 8 14-8 12" opacity=".7"/>
+   <path d="M-25-59l13 4 35-18-13-4Z" fill="currentColor"/>
+  </g>
+  <g id="robot" stroke="#aee1e2" stroke-width=".8">
+   <ellipse cy="6" rx="28" ry="11" fill="#03171d" stroke="none" opacity=".7"/>
+   <path d="M-23 1v-10l20-10 26 7v10L2 9Z" fill="currentColor"/>
+   <path d="M-23-9l20-10 26 7L2-2Z" fill="#283c45"/>
+   <path d="M-16-9v-18l20 5v18Z" fill="url(#steel)"/>
+   <path d="M4-4v-18l13-7v18Z" fill="#0a1a21"/>
+   <path d="M-16-27l13-7 20 5-13 7Z" fill="#061419" stroke-width="2"/>
+   <path d="M-12-23l12 16m-12-4L0-20m6 8 9-5M6-17l9-5M-6-31v-10" stroke-width="1.4"/>
+   <circle cx="-6" cy="-41" r="2" fill="#ffe868"/>
+   <path d="M-19-4l10 3m15 3 13-7" stroke="#fff" stroke-width="2"/>
+   <path d="M-21 3l6 2m5 1 6 2m11 0 6-3m3-2 5-2" stroke="#051319" stroke-width="3"/>
+  </g>
+  <g id="wall">
+   <path d="M0 0v-21h456V0Z" fill="#17333c" fill-opacity=".33" stroke="#83c4cc"/>
+   <path d="M0-20h456M0-2h456" stroke="#9cd4d8" stroke-width="2"/>
+   <path d="M0 0v-21m38 0V0m38 0v-21m38 0V0m38 0v-21m38 0V0m38 0v-21m38 0V0m38 0v-21m38 0V0m38 0v-21m38 0V0m38 0v-21" stroke="#95c4ca" stroke-width="2"/>
+   <path d="M0-18h114M342-18h114" stroke="#b7f7f1"/>
+  </g>
+  <g id="end">
+   <path d="M0 0v-30h224V0Z" fill="url(#steel)" stroke="#85afba"/>
+   <path d="M0-30h224M0-4h224" stroke="currentColor" stroke-width="4"/>
+   <path d="M3-24h68v14H3Zm75 0h68v14H78Zm75 0h68v14h-68Z" fill="currentColor" opacity=".52"/>
+   <path d="M0 0v-32m74 0V0m76 0v-32m74 0V0" stroke="#bbebee" stroke-width="3"/>
+   <path d="M3-30h218" stroke="#fff" opacity=".56"/>
+  </g>
+ </defs>
+ <g transform="matrix(.86 .22 -.8 .42 211 71)">
+  <g stroke="#6bf9e7" opacity=".39">
+   <path d="M-55-26h565M-55 250h565M-30-58v345M486-58v345"/>
+   <path d="M0-58v346M456-58v346M-80 0h616M-80 224h616M228-79v380M-66 112h590" stroke-dasharray="10 6 2 6"/>
+   <path d="M-40-26h20m-10-10v20m506-10h20m-10-10v20M-40 250h20m-10-10v20m506-10h20m-10-10v20" stroke-width="3"/>
+   <path d="M-5-20l10-12m446 12 10-12M-5 256l10-12m446 12 10-12" stroke-width="2"/>
+  </g>
+  <path d="M0 0h456v224H0Z" fill="url(#floor)" stroke="#b3e8eb" stroke-width="3"/>
+  <path d="M0 0h456v224H0Z" fill="url(#grid)"/>
+  <path d="M0 0h116v224H0Z" fill="#ff3947" opacity=".22"/>
+  <path d="M456 0H340v224h116Z" fill="#157aff" opacity=".37"/>
+  <path d="M0 4h114v216H0m29-1V6" stroke="#ff485a" stroke-width="4"/>
+  <path d="M456 4H342v216h114m-29-1V6" stroke="#329aff" stroke-width="4"/>
+  <path d="M228 0v224M0 70h32v84H0m456 0h-32V70h32" stroke="#b3eae8" stroke-width="2"/>
+  <path d="M113 45h230M113 179h230" stroke="#86c3ce" stroke-dasharray="4 5"/>
+  <path d="M192 76h72v72h-72Z" fill="#101f24" stroke="#7ecfcb"/>
+  <path d="M103 45h22v134h-22Zm228 0h22v134h-22Z" fill="url(#bars)" opacity=".42"/>
+ </g>
+ <use xlink:href="#wall" transform="matrix(.86 .22 0 1 211 71)"/>
+ <use xlink:href="#end" color="#ff394d" transform="matrix(-.8 .42 0 1 211 71)"/>
+ <use xlink:href="#tower" color="#ff4557" x="184" y="102"/>
+ <use xlink:href="#truss" color="#ff4557" x="280" y="114"/>
+ <use xlink:href="#truss" color="#298aff" x="476" y="164"/>
+ <use xlink:href="#robot" color="#ff3c50" x="139" y="133"/>
+ <use xlink:href="#fuel" x="179" y="150"/>
+ <use xlink:href="#ball" x="135" y="153"/>
+ <use xlink:href="#ball" x="93" y="158"/>
+ <use xlink:href="#hub" color="#ff364c" x="219" y="143"/>
+ <use xlink:href="#fuel" x="315" y="146"/>
+ <use xlink:href="#fuel" x="330" y="154"/>
+ <use xlink:href="#fuel" x="308" y="156"/>
+ <use xlink:href="#fuel" x="345" y="161"/>
+ <use xlink:href="#fuel" x="320" y="165"/>
+ <use xlink:href="#fuel" x="303" y="166"/>
+ <use xlink:href="#fuel" x="291" y="159"/>
+ <use xlink:href="#fuel" x="334" y="171"/>
+ <use xlink:href="#fuel" x="309" y="176"/>
+ <use xlink:href="#fuel" x="297" y="182"/>
+ <use xlink:href="#fuel" x="324" y="183"/>
+ <use xlink:href="#ball" x="305" y="192"/>
+ <use xlink:href="#ball" x="245" y="188"/>
+ <use xlink:href="#ball" x="265" y="168"/>
+ <use xlink:href="#ball" x="368" y="183"/>
+ <use xlink:href="#ball" x="273" y="183"/>
+ <use xlink:href="#ball" x="216" y="169"/>
+ <use xlink:href="#ball" x="344" y="199"/>
+ <use xlink:href="#ball" x="369" y="210"/>
+ <use xlink:href="#hub" color="#248aff" x="416" y="193"/>
+ <use xlink:href="#tower" color="#298aff" x="520" y="192"/>
+ <use xlink:href="#robot" color="#207bff" x="469" y="209"/>
+ <use xlink:href="#fuel" x="438" y="231"/>
+ <use xlink:href="#ball" x="419" y="224"/>
+ <use xlink:href="#end" color="#2786ff" transform="matrix(-.8 .42 0 1 603 171)"/>
+ <path d="M32 165l392 100 179-94v10l-179 94L32 175Z" fill="#09191f" stroke="#699daa"/>
+ <path d="M34 171l94 24" stroke="#ff394d" stroke-width="4"/>
+ <path d="M328 246l96 24 176-92" stroke="#2389ff" stroke-width="4"/>
+ <use xlink:href="#wall" transform="matrix(.86 .22 0 1 32 165)"/>
+ <use xlink:href="#truss" color="#ff4557" x="136" y="191"/>
+ <use xlink:href="#truss" color="#298aff" x="332" y="241"/>
+</svg>

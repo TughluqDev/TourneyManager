@@ -1,0 +1,6 @@
+# FieldOps artwork and credits
+
+- The FieldOps mark and isometric arena are original SVG artwork. The illustration is decorative and is not a scale field diagram.
+- FIRST, FIRST Robotics Competition, FIRST AGE and REBUILT belong to their respective rights holders. This independent FRSim event utility does not claim endorsement. No official logos or redistributed game artwork are bundled. The season download page featured a newer season and permission for distributing archived graphics in this software was not established.
+- Reference material reviewed includes [FIRST branding](https://www.firstinspires.org/brand/logos-guidelines), [season downloads](https://www.firstinspires.org/resources/library/season-brand-downloads), [FRC season materials](https://www.firstinspires.org/resources/library/frc/season-materials), [playing field](https://www.firstinspires.org/resources/library/frc/playing-field), [2026 game manual](https://firstfrc.blob.core.windows.net/frc2026/Manual/HTML/2026GameManual.htm) and [FRSim REBUILT](https://rebuilt.frsim.com/). Qualification points, bonuses and draft behavior follow the FRSim event specification.
+- Inter and Barlow Condensed are bundled via Fontsource under the SIL Open Font License. Lucide icons are provided by lucide-react under the ISC and MIT licenses. See the local licenses under public/licenses.
