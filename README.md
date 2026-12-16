@@ -22,7 +22,7 @@ The frontend build must precede Go compilation because Go embeds `dist/`. For fr
 1. Explore Ontario Invitational on first launch or use **Events** to create a tournament. Return to any saved event from the same menu.
 2. Under **Participants**, paste one name per line. Assign at least two players per field. Set the format before generating the schedule.
 3. Preview and confirm in **Qualifications**. Enter both scores, click earned bonuses and press Enter. SUR marks an uncounted appearance. A forfeit awards zero RP and counts as zero score for the forfeiter. Click **Edit** for corrections or replay. Click a name in **Rankings** for history.
-4. Finalize scores to seed captains. If one seat remains, choose a solo alliance or withdraw the last seed before the first pick. Declines remove candidates until reconsidered. Confirm the rosters before starting playoffs.
+4. Finalize scores to seed captains. Declines remove candidates until reconsidered. You can withdraw the last seed before the first pick. If someone finishes the draft alone, choose **Forfeit solo alliance** or keep them in playoffs. You can restore the solo alliance until you confirm the rosters.
 5. Open any ready bracket match. Ties require another attempt. Corrections list dependent scores that will be cleared. Grand finals are first to two. Finalize to reveal results. Teams eliminated in the same round are listed in seed order.
 6. **Audience display** opens a separate read-only tab for a second monitor. It polls every 1.4 seconds. Use one operator tab. A stale revision is rejected, so reload before retrying.
 

@@ -386,7 +386,7 @@ function Tournament({
   restore: (e: EventData) => void
   remove: () => void
 }) {
-  const { rows, pool, a, index, candidates, po } = derive(e)
+  const { rows, pool, a, index, candidates, po, soloId } = derive(e)
   const { players, stage, matches, divs } = e
   const names = Object.fromEntries(players.map((p) => [p.id, p.name]))
   const [edit, setEdit] = useState<Match>(),
@@ -430,8 +430,8 @@ function Tournament({
                 ? 'Confirm the final two-player alliance.'
                 : pool.length < rows.length
                   ? 'Confirm withdrawal of ' + rows.at(-1)?.name + '.'
-                  : pool.length % e.size === 1
-                    ? 'Confirm solo participation.'
+                  : soloId
+                    ? names[soloId] + (e.soloForfeit ? ' will forfeit.' : ' will play solo.')
                     : '')
             : 'Lock playoff scores and reveal the champion?'
     if (confirm(note)) {
@@ -906,7 +906,27 @@ function Tournament({
       empty('Finalize qualifications to seed the draft')
     ) : (
       <>
-        {active && rows.length % e.size === 1 && (
+        {soloId && (
+          <div className="panel between pad mb-4">
+            <div>
+              <div className="eyebrow">Solo alliance</div>
+              <h2>{names[soloId]} {e.soloForfeit ? 'has forfeited' : 'will play solo'}</h2>
+            </div>
+            {active && (
+              <B
+                variant={e.soloForfeit ? 'outline' : 'destructive'}
+                onClick={() => {
+                  if (e.soloForfeit) save({ soloForfeit: undefined })
+                  else if (confirm(`Withdraw ${names[soloId]} from playoffs? All other rosters and qualification results will stay unchanged.`))
+                    save({ soloForfeit: soloId })
+                }}
+              >
+                {e.soloForfeit ? 'Restore solo alliance' : 'Forfeit solo alliance'}
+              </B>
+            )}
+          </div>
+        )}
+        {active && !last && rows.length % e.size === 1 && (
           <div className="panel between pad mb-4">
             <p>
               One seat remains.{' '}
@@ -952,7 +972,8 @@ function Tournament({
             <B
               variant="outline"
               onClick={() => {
-                if (confirm('Undo the last invitation?')) save({ actions: e.actions.slice(0, -1) })
+                if (confirm(e.soloForfeit ? 'Undo the last invitation and restore the solo player?' : 'Undo the last invitation?'))
+                  save({ actions: e.actions.slice(0, -1), soloForfeit: undefined })
               }}
             >
               <RotateCcw />

@@ -12,6 +12,7 @@ export type EventData = {
   players: Player[]
   matches: Match[]
   solo: boolean
+  soloForfeit?: string
   actions: { id: string; accept: boolean }[]
   titles: Record<number, string>
   results: Results
@@ -37,17 +38,21 @@ export function fresh(name: string): EventData {
 export function derive(e: EventData) {
   const rows = rankings(e.players, e.matches, e.seed)
   const pool = rows.length % e.size === 1 && !e.solo ? rows.slice(0, -1) : rows
-  const a = draft(
+  const rosters = draft(
     rows,
     e.size,
     e.actions.filter((x) => x.accept).map((x) => x.id),
     e.solo,
   ).map((t, i) => ({ ...t, name: e.titles[i] || t.name }))
-  const index = turn(a)
+  const index = turn(rosters)
+  // Replay picks with every captain present, then remove only the completed solo roster.
+  const final = rosters.at(-1)
+  const soloId = index === -1 && final?.cap === 1 ? final.members[0] : undefined
+  const a = soloId && e.soloForfeit === soloId ? rosters.slice(0, -1) : rosters
   const candidates = pool.filter(
     (p) => eligible(a, index, p.id) && !e.actions.some((x) => x.id === p.id && !x.accept),
   )
-  return { rows, pool, a, index, candidates, po: bracket(a, e.results) }
+  return { rows, pool, a, index, candidates, soloId, po: bracket(a, e.results) }
 }
 export function validate(e: EventData) {
   const check = (ok: unknown) => {
@@ -113,7 +118,8 @@ export function validate(e: EventData) {
           (p) => p.id === x.id,
         ),
     )
-  const { index, candidates, po } = derive(e)
+  const { index, candidates, po, soloId } = derive(e)
+  check(e.soloForfeit === undefined || (e.stage >= 2 && e.soloForfeit === soloId))
   check(!e.invite || (e.stage === 2 && candidates.some((p) => p.id === e.invite)))
   check(e.stage < 3 || index === -1)
   check(e.stage < 4 || po.champion !== undefined)
